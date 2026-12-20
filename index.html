@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NexusIQ | Intelligent League Coaching</title>
+<style>
+:root {
+  --bg: #080b14;
+  --panel: #111827;
+  --purple: #a78bfa;
+  --cyan: #22d3ee;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 7%;
+  border-bottom: 1px solid #ffffff12;
+}
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+.logo span { color: var(--cyan); }
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  margin-left: 18px;
+}
+.hero {
+  text-align: center;
+  padding: 110px 20px;
+  background: radial-gradient(
+    ellipse at top, #26204b, #080b14 70%
+  );
+}
+.badge {
+  display: inline-block;
+  border: 1px solid #22d3ee55;
+  color: var(--cyan);
+  padding: 6px 18px;
+  border-radius: 30px;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+h1 {
+  font-size: clamp(42px, 7vw, 80px);
+  line-height: 1.1;
+  margin: 28px 0;
+  background: linear-gradient(
+    90deg, #ffffff, #a78bfa, #22d3ee
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.hero p {
+  max-width: 680px;
+  margin: 0 auto 35px;
+  color: var(--muted);
+  font-size: 19px;
+}
+.button {
+  display: inline-block;
+  padding: 14px 30px;
+  background: linear-gradient(90deg, #7c3aed, #0891b2);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+section {
+  max-width: 1150px;
+  margin: auto;
+  padding: 65px 25px;
+}
+h2 { font-size: 32px; }
+.subtitle { color: var(--muted); }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(260px, 1fr)
+  );
+  gap: 20px;
+  margin-top: 35px;
+}
+.card {
+  padding: 28px;
+  background: var(--panel);
+  border: 1px solid #ffffff12;
+  border-radius: 14px;
+  transition: 0.2s;
+}
+.card:hover {
+  border-color: var(--purple);
+  transform: translateY(-4px);
+}
+.card h3 { color: var(--purple); }
+.card p { color: var(--muted); }
+.number {
+  color: var(--cyan);
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+.panel {
+  padding: 35px;
+  background: var(--panel);
+  border: 1px solid #ffffff12;
+  border-radius: 14px;
+}
+a { color: var(--cyan); }
+footer {
+  padding: 40px 8%;
+  border-top: 1px solid #ffffff12;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+@media(max-width:600px) {
+  nav { flex-direction: column; gap: 12px; }
+  .hero { padding: 75px 20px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">NEXUS<span>IQ</span></div>
+  <div>
+    <a href="#features">Features</a>
+    <a href="#development">Development</a>
+    <a href="#privacy">Privacy</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="badge">CURRENTLY IN DEVELOPMENT</div>
+  <h1>Play Smarter.<br>Improve Faster.</h1>
+  <p>
+    A next-generation AI-powered coaching companion
+    designed to help League of Legends players understand
+    their performance and become better players.
+  </p>
+  <a class="button" href="#features">
+    Explore Our Vision
+  </a>
+</header>
+
+<section id="features">
+  <h2>Intelligence built for improvement.</h2>
+  <p class="subtitle">
+    Explore the planned features of NexusIQ.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="number">01 / COACHING</div>
+      <h3>Personalized AI Coach</h3>
+      <p>Educational recommendations tailored to
+      your individual gameplay and performance.</p>
+    </div>
+
+    <div class="card">
+      <div class="number">02 / ANALYTICS</div>
+      <h3>Post-Game Analysis</h3>
+      <p>Understand your strengths, mistakes,
+      and opportunities for improvement.</p>
+    </div>
+
+    <div class="card">
+      <div class="number">03 / CHAMPIONS</div>
+      <h3>Champion Intelligence</h3>
+      <p>Explore champion mastery, matchup statistics,
+      and personalized champion pool insights.</p>
+    </div>
+
+    <div class="card">
+      <div class="number">04 / STRATEGY</div>
+      <h3>Draft Analysis</h3>
+      <p>Planned educational team composition and
+      champion selection insights, subject to Riot's
+      applicable developer policies.</p>
+    </div>
+
+    <div class="card">
+      <div class="number">05 / PROGRESSION</div>
+      <h3>Performance Tracking</h3>
+      <p>Track your development over time and identify
+      areas that deserve focused practice.</p>
+    </div>
+
+    <div class="card">
+      <div class="number">06 / LEARNING</div>
+      <h3>Personalized Training</h3>
+      <p>Build structured improvement plans around
+      your goals and historical performance.</p>
+    </div>
+  </div>
+</section>
+
+<section id="development">
+  <h2>Development & Competitive Integrity</h2>
+  <div class="panel">
+    <p>
+      NexusIQ is currently in the planning and early
+      development stage. The application is not yet
+      publicly available.
+    </p>
+    <p>
+      We intend to use permitted Riot Games APIs and
+      developer resources, including Match-V5,
+      Account-V1, Summoner-V4, League-V4,
+      Champion-Mastery-V4 and Data Dragon.
+    </p>
+    <p>
+      NexusIQ is designed to support player education
+      without automating gameplay, accessing game process
+      memory, revealing hidden information, interfering
+      with Vanguard, or creating unauthorized competitive
+      advantages.
+    </p>
+    <p>
+      Future client integration and contextual assistance
+      will be evaluated against Riot's developer policies
+      before implementation.
+    </p>
+  </div>
+</section>
+
+<section id="privacy">
+  <h2>Privacy & Data Protection</h2>
+  <div class="panel">
+    <p>
+      This informational website does not contain account
+      registration, analytics scripts, or player data
+      collection forms. Our hosting provider may process
+      technical information necessary to deliver the site.
+    </p>
+    <p>
+      The planned application will use permitted game
+      information to provide educational analysis.
+      API credentials will be stored securely.
+    </p>
+    <p>
+      A comprehensive application privacy policy will be
+      published before player data collection or public
+      application access begins.
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact & Development</h2>
+  <p class="subtitle">
+    Follow the project or submit development inquiries
+    through our public GitHub repository.
+  </p>
+  <a class="button"
+     href="https://github.com/TFloweezy/nexusiq">
+    Visit Project Repository
+  </a>
+</section>
+
+<footer>
+  <p>NexusIQ &copy; 2026</p>
+  <p>
+    NexusIQ is an independent project and is not
+    endorsed by Riot Games. Riot Games and all associated
+    properties are trademarks or registered trademarks
+    of Riot Games, Inc.
+  </p>
+</footer>
+
+</body>
+</html>
